@@ -1,6 +1,36 @@
 {
-  "updated": "December 02, 2026",
+  "updated": "December 03, 2026",
   "posts": [
+    {
+      "title": "Township of Nipissing – 2026 Holiday Hours – Landfill",
+      "url": "https://nipissingtownship.com/township-of-nipissing-landfill-holiday-hours/",
+      "date": "December 02, 2026",
+      "date_iso": "2026-12-02",
+      "excerpt": "Thursday December 24th (Wolfe Lake Landfill) Close at 12:00 p.m. (Noon) Friday December 25th Closed (Bear Creek Landfill) Saturday December 26th Closed (Wolfe Lake Landfill) Thursday December 31st (Wolfe Lake Landfill)…",
+      "source": "Township of Nipissing",
+      "priority": 1,
+      "fingerprint": "1200 2026 24thwolfe 25th 26th 31stwolfe appeared closedbear closedwolfe creek december first friday holiday hours lake landfill landfillclose nipissing noon pm post saturday thursday township"
+    },
+    {
+      "title": "Township of Nipissing 2026 Holiday Hours – Township Office",
+      "url": "https://nipissingtownship.com/2026-holiday-hours-township-office/",
+      "date": "December 02, 2026",
+      "date_iso": "2026-12-02",
+      "excerpt": "Thursday December 24th Closed at Noon Friday December 25th Closed Monday December 28th Closed Thursday December 31st Closed at Noon Friday January 1st Closed Wishing you and your family a safe and magical holiday…",
+      "source": "Township of Nipissing",
+      "priority": 1,
+      "fingerprint": "1st 2026 24th 25th 28th 31st appeared closed closedmonday closedthursday december family first holiday hours january nipissing noonfriday office post thursday township wishing you your"
+    },
+    {
+      "title": "Office Closure",
+      "url": "https://nipissingtownship.com/office-closure/",
+      "date": "December 02, 2026",
+      "date_iso": "2026-12-02",
+      "excerpt": "The Municipal Office will be closed on Wednesday December 9, 2026 to the public to allow staff to participate in mandatory training. We will respond to any inquiries the following business day. Thank you. For General…",
+      "source": "Township of Nipissing",
+      "priority": 1,
+      "fingerprint": "2026 9 allow any appeared closed closure december first following inquiries mandatory municipal nipissing office participate post public respond staff township training wednesday will"
+    },
     {
       "title": "Community Board Member – Volunteer Position",
       "url": "https://nipissingtownship.com/community-board-member-volunteer-position/",
@@ -22,16 +52,6 @@
       "fingerprint": "460 adjustment appeared application by committee first hearing jeff location minor niagara nipissing notice owner post property public purpose re road township variance warner"
     },
     {
-      "title": "VOLUNTEER OPPORTUNITIES:",
-      "url": "https://nipissingtownship.com/volunteer-opportunities/",
-      "date": "November 18, 2026",
-      "date_iso": "2026-11-18",
-      "excerpt": "The Township of Nipissing is currently looking for Members for the following committees: • 2 Vacancies to be filled for the Township of Nipissing Recreation Committee. • 2 Vacancies to be filled for the Township of…",
-      "source": "Township of Nipissing",
-      "priority": 1,
-      "fingerprint": "2 appeared committee committees currently filled first following looking members nipissing opportunities post recreation township vacancies volunteer"
-    },
-    {
       "title": "Integrity Commissioner Service",
       "url": "https://nipissingtownship.com/integrity-commissioner-service/",
       "date": "November 18, 2026",
@@ -40,6 +60,16 @@
       "source": "Township of Nipissing",
       "priority": 1,
       "fingerprint": "2 2026 appeared by commissioner contact copy december document due first integrity invites nipissing obtain office please post proposals rfp service services township"
+    },
+    {
+      "title": "VOLUNTEER OPPORTUNITIES:",
+      "url": "https://nipissingtownship.com/volunteer-opportunities/",
+      "date": "November 18, 2026",
+      "date_iso": "2026-11-18",
+      "excerpt": "The Township of Nipissing is currently looking for Members for the following committees: • 2 Vacancies to be filled for the Township of Nipissing Recreation Committee. • 2 Vacancies to be filled for the Township of…",
+      "source": "Township of Nipissing",
+      "priority": 1,
+      "fingerprint": "2 appeared committee committees currently filled first following looking members nipissing opportunities post recreation township vacancies volunteer"
     },
     {
       "title": "Remembrance Day Closure",
